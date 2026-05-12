@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seed">#2F6B4F</color>
+    <string name="app_name">Namma Mistri</string>
+    <style name="Theme.NammaMistri" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#F7FAF6</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

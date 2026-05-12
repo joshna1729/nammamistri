@@ -1,0 +1,16 @@
+com.nammamistri.app
+color seed
+drawable ic_add
+drawable ic_ai
+drawable ic_calculate
+drawable ic_launcher_background
+drawable ic_photo
+drawable ic_rate
+drawable ic_save
+drawable ic_send
+drawable ic_site
+drawable ic_team
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme_NammaMistri

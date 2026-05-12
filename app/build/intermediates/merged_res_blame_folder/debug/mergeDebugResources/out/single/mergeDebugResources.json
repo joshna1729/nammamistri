@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.nammamistri.app-debug-43:/drawable_ic_ai.xml.flat",
+        "source": "com.nammamistri.app-main-45:/drawable/ic_ai.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-43:/drawable_ic_team.xml.flat",
+        "source": "com.nammamistri.app-main-45:/drawable/ic_team.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-43:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.nammamistri.app-main-45:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-43:/drawable_ic_rate.xml.flat",
+        "source": "com.nammamistri.app-main-45:/drawable/ic_rate.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-43:/drawable_ic_save.xml.flat",
+        "source": "com.nammamistri.app-main-45:/drawable/ic_save.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-43:/drawable_ic_site.xml.flat",
+        "source": "com.nammamistri.app-main-45:/drawable/ic_site.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-43:/drawable_ic_photo.xml.flat",
+        "source": "com.nammamistri.app-main-45:/drawable/ic_photo.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-43:/drawable_ic_add.xml.flat",
+        "source": "com.nammamistri.app-main-45:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-43:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.nammamistri.app-main-45:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-43:/drawable_ic_calculate.xml.flat",
+        "source": "com.nammamistri.app-main-45:/drawable/ic_calculate.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-43:/drawable_ic_send.xml.flat",
+        "source": "com.nammamistri.app-main-45:/drawable/ic_send.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-43:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.nammamistri.app-main-45:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

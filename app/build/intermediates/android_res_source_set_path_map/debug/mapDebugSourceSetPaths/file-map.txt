@@ -1,0 +1,7 @@
+com.nammamistri.app-updated_navigation_xml-0 C:\Users\endlu\OneDrive\Desktop\project intern\app\build\generated\updated_navigation_xml\debug
+com.nammamistri.app-packageDebugResources-1 C:\Users\endlu\OneDrive\Desktop\project intern\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.nammamistri.app-packageDebugResources-2 C:\Users\endlu\OneDrive\Desktop\project intern\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.nammamistri.app-debug-3 C:\Users\endlu\OneDrive\Desktop\project intern\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.nammamistri.app-debug-4 C:\Users\endlu\OneDrive\Desktop\project intern\app\src\debug\res
+com.nammamistri.app-main-5 C:\Users\endlu\OneDrive\Desktop\project intern\app\src\main\res
+gradleHome-0 C:\Users\endlu\.gradle
